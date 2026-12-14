@@ -14,6 +14,7 @@
 
 ------------------------------------------------------------------------
 
+<!-- Hidden for now, restore once LeetCode stats are meaningful
 ## 🧠 Algorithmic Thinking
 
 I maintain algorithmic sharpness through regular problem solving and
@@ -23,6 +24,7 @@ competitive programming practice.
 Stats](https://leetcard.jacoblin.cool/valentindumas?theme=dark&font=baloo&ext=heatmap)](https://leetcode.com/valentindumas/)
 
 ------------------------------------------------------------------------
+-->
 
 ## About Me
 
